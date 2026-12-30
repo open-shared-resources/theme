@@ -3,6 +3,7 @@
 #js_block_border_custom_cf_about_me > .title,
 #js_block_border_custom_cf_who_i_d_like_to_meet,
 #js_block_border_custom_cf_orientation_sexuelle,
-#js_block_border_profile_info {
+#js_block_border_profile_info,
+#content > div._block_content > div.alert.alert-info.mt-2.ml-1 {
     display: none!important;
 }
