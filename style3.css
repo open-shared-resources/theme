@@ -12,3 +12,13 @@
 #js_block_border_custom_cf_about_me {
     margin: 0!important;
 }
+
+div[data-class="profile_menu_is_fixed"] {
+    border-radius:0!important;
+    margin-bottom:16px!important;
+}
+
+#js_block_border_custom_cf_about_me > div.content,
+#content-stage {
+    padding:0!important;
+}
