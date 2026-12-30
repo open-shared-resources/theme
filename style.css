@@ -6,3 +6,7 @@
 #js_block_border_profile_info {
     display: none!important;
 }
+
+#js_block_border_custom_cf_about_me {
+    margin: 0!important;
+}
