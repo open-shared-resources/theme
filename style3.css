@@ -39,8 +39,8 @@ div[data-class="profile_menu_is_fixed"] {
         height:190px!important;
         border-radius: 6px 6px 0 0 !important;
     }
+}
 
-    .profiles_banner .profiles_banner_bg > .cover_bg {
-        background: rgb(38 60 53);
-    }
+.profiles_banner .profiles_banner_bg > .cover_bg {
+    background: rgb(38 60 53);
 }
