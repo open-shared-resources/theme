@@ -70,4 +70,5 @@ div.profiles_banner > div.profile-info-block > div.profile-info > div.profile-ex
 
 div.profiles_banner > div.profile-info-block > div.profile-info > div.profile-extra-info > div::after {
     content: "trans soumise, vit quelque part dans le Morbihan";
+    font-size: 14px;
 }
