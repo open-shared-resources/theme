@@ -22,3 +22,11 @@ div[data-class="profile_menu_is_fixed"] {
 #content-stage {
     padding:0!important;
 }
+
+@media (min-width: 992px) {
+    ._is_profile_view .profiles_banner::after {
+        display: none !important;
+        background-image: none !important;
+        content: none !important;
+    }
+}
