@@ -44,3 +44,22 @@ div[data-class="profile_menu_is_fixed"] {
 .profiles_banner .profiles_banner_bg > .cover_bg {
     background: rgb(38 60 53);
 }
+
+@import url('https://fonts.googleapis.com/css2?family=Italianno&display=swap');
+
+h1.has-status-online > a {
+    font-family: 'Italianno', cursive !important;
+    font-weight: 400 !important;
+    font-size: 38px !important;
+}
+
+h1.has-status-online > a {
+    font-size: 0 !important;
+}
+
+h1.has-status-online > a::after {
+    content: "Azælia";
+    font-family: 'Italianno', cursive;
+    font-size: 38px;
+    font-weight: 400;
+}
