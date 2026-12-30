@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Italianno&family=Cinzel+Decorative&display=swap');
+
+#js_block_border_custom_cf_about_me > .title,
+#js_block_border_custom_cf_who_i_d_like_to_meet,
+#js_block_border_custom_cf_orientation_sexuelle,
+#js_block_border_custom_cf_r_sultat_bdsmtest,
+#js_block_border_profile_info,
+#content > div._block_content > div.alert.alert-info.mt-2.ml-1 {
+    display: none!important;
+}
+
+#js_block_border_custom_cf_about_me {
+    margin: 0!important;
+}
+
+div[data-class="profile_menu_is_fixed"] {
+    border-radius:0!important;
+    margin-bottom:16px!important;
+}
+
+#js_block_border_custom_cf_about_me > div.content,
+#content-stage {
+    padding:0!important;
+}
+
+@media (min-width: 992px) {
+    ._is_profile_view .profiles_banner::after {
+        display: none !important;
+        background-image: none !important;
+        content: none !important;
+    }
+
+    ._is_profile_view .profiles_banner .profile-info-block .profile-info:before {
+        height: 0px!important;
+    }
+
+    div.profiles_banner {
+        min-height:0!important;
+        height:190px!important;
+        border-radius: 6px 6px 0 0 !important;
+    }
+}
+
+.profiles_banner .profiles_banner_bg > .cover_bg {
+    background: rgb(38 60 53);
+}
