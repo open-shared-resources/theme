@@ -3,7 +3,7 @@
 /* BASE */
 
 main.art-nouveau {
-  margin: -425px -16px 0;
+  margin: -390px -16px 0;
   width: calc(100% + 32px);
   box-sizing: border-box;
   background: #f4efe3;
@@ -13,6 +13,10 @@ main.art-nouveau {
 
 .art-nouveau * {
   box-sizing: border-box;
+}
+
+#content-stage {
+    clip-path: inset(-98px 0 98px 0);
 }
 
 /* HERO */
