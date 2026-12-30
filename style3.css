@@ -38,5 +38,6 @@ div[data-class="profile_menu_is_fixed"] {
         min-height:0!important;
         height:190px!important;
         border-radius: 6px 6px 0 0 !important;
+        background:#263c35!important;
     }
 }
