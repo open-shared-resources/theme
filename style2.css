@@ -7,3 +7,7 @@
 #content > div._block_content > div.alert.alert-info.mt-2.ml-1 {
     display: none!important;
 }
+
+#js_block_border_custom_cf_about_me {
+    margin: 0!important;
+}
