@@ -30,3 +30,7 @@ div[data-class="profile_menu_is_fixed"] {
         content: none !important;
     }
 }
+
+._is_profile_view .profiles_banner .profile-info-block .profile-info:before {
+    height: 0px!important;
+}
