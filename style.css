@@ -4,6 +4,17 @@
     display: none!important;
 }
 
+#js_block_border_custom_cf_about_me > div.title {
+    font-size: 0;
+}
+
+#js_block_border_custom_cf_about_me > div.title::after {
+    content: "test";
+    font-family: 'Dancing Script', cursive;
+    font-size: 24px;
+    font-weight: 600;
+}
+
 /* BASE */
 
 main.art-nouveau {
