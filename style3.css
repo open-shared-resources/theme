@@ -29,8 +29,14 @@ div[data-class="profile_menu_is_fixed"] {
         background-image: none !important;
         content: none !important;
     }
-}
 
-._is_profile_view .profiles_banner .profile-info-block .profile-info:before {
-    height: 0px!important;
+    ._is_profile_view .profiles_banner .profile-info-block .profile-info:before {
+        height: 0px!important;
+    }
+
+    div.profiles_banner {
+        min-height:0!important;
+        height:190px!important;
+        border-radius: 6px 6px 0 0 !important;
+    }
 }
